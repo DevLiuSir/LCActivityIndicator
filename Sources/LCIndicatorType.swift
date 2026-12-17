@@ -55,4 +55,72 @@ public enum LCIndicatorType {
     
     /// 渐变指示器，圆形的渐变效果
     case gradient(colors: [Color], lineCap: CGLineCap, lineWidth: CGFloat)
+    
+    /// TikTok 风格双色重叠刷新加载指示器，支持自定义两个圆的颜色
+    case tikTokRefresh(primaryColor: Color = .cyan, secondaryColor: Color = .red, diameter: CGFloat = 20, duration: Double = 0.8)
+    
+    /// 三角形交换位置的三个圆点
+    case threeTriangleSwappingDots(color: Color = .black, triangleHeight: CGFloat = 30)
+    
+    /// 双方块对角错位旋转循环
+    case twoSquares(color: Color = .accentColor,
+                    blockSize: CGFloat = 10,
+                    offsetDistance: CGFloat = 7,
+                    cornerRadius: CGFloat = 2,
+                    duration: Double = 1.2)
+    
+    /// 三方块分步错位滑移指示器
+    case threeSquaresShift(
+        colors: [Color] = [
+            Color(red: 0.56, green: 0.84, blue: 0.12),
+            Color(red: 0.18, green: 0.56, blue: 0.76),
+            Color(red: 0.92, green: 0.34, blue: 0.18)
+        ],
+        blockSize: CGFloat = 14,
+        spacing: CGFloat = 3,
+        cornerRadius: CGFloat = 2,
+        stepDuration: Double = 0.5,
+        stepInterval: Double = 0.3,
+        cyclePause: Double = 0.2
+    )
+    
+    /// 四方块网格协同变化
+    case fourSquaresGrid(
+        color: Color = .accentColor,
+        squareSize: CGFloat = 11,
+        spacing: CGFloat = 5,
+        duration: Double = 1.4
+    )
+    
+    /// 中心方块与外围 4 个小方块聚散
+    case squareOrbitScatter(
+        color: Color = .accentColor,
+        centerSize: CGFloat = 16,
+        outerSize: CGFloat = 6,
+        orbitRadius: CGFloat = 13,
+        duration: Double = 1.6
+    )
+    
+    /// 中心方块与外围 8 个小方块聚散矩阵
+    case squareMatrixScatter(
+        color: Color = .accentColor,
+        centerSize: CGFloat = 14,
+        outerSize: CGFloat = 5,
+        scatterDistance: CGFloat = 12,
+        duration: Double = 1.5
+    )
+    /// 螺旋点阵旋转指示器
+    case spiralDots(
+        color: Color = .accentColor,
+        radius: CGFloat = 16,
+        dotCount: Int = 18,
+        duration: Double = 1.6
+    )
+
+    /// 时钟指针旋转指示器
+    case clockHandSpinner(
+        color: Color = .accentColor,
+        size: CGFloat = 28,
+        duration: Double = 1.0
+    )
 }

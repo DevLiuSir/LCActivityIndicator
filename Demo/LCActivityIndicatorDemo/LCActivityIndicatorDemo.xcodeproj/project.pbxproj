@@ -1,0 +1,488 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6BCC1B5730D3A95500630D67 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5430D3A95500630D67 /* ContentView.swift */; };
+		6BCC1B5830D3A95500630D67 /* LCActivityIndicatorDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5530D3A95500630D67 /* LCActivityIndicatorDemoApp.swift */; };
+		6BCC1B5930D3A95500630D67 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5330D3A95500630D67 /* Assets.xcassets */; };
+		6BCC1B6D30D3A97600630D67 /* ArcsIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5B30D3A97600630D67 /* ArcsIndicatorView.swift */; };
+		6BCC1B6E30D3A97600630D67 /* LCIndicatorType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6B30D3A97600630D67 /* LCIndicatorType.swift */; };
+		6BCC1B6F30D3A97600630D67 /* GradientIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6030D3A97600630D67 /* GradientIndicatorView.swift */; };
+		6BCC1B7030D3A97600630D67 /* EqualizerIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5E30D3A97600630D67 /* EqualizerIndicatorView.swift */; };
+		6BCC1B7130D3A97600630D67 /* AccordionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5A30D3A97600630D67 /* AccordionView.swift */; };
+		6BCC1B7230D3A97600630D67 /* PulseCircleIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6630D3A97600630D67 /* PulseCircleIndicatorView.swift */; };
+		6BCC1B7330D3A97600630D67 /* GrowingArcIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6130D3A97600630D67 /* GrowingArcIndicatorView.swift */; };
+		6BCC1B7430D3A97600630D67 /* LCActivityIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6A30D3A97600630D67 /* LCActivityIndicator.swift */; };
+		6BCC1B7530D3A97600630D67 /* LoadingThreeBallsBouncing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6330D3A97600630D67 /* LoadingThreeBallsBouncing.swift */; };
+		6BCC1B7630D3A97600630D67 /* AudioWaveEqualizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5C30D3A97600630D67 /* AudioWaveEqualizer.swift */; };
+		6BCC1B7730D3A97600630D67 /* ScalingDotsIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6830D3A97600630D67 /* ScalingDotsIndicatorView.swift */; };
+		6BCC1B7830D3A97600630D67 /* DefaultIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5D30D3A97600630D67 /* DefaultIndicatorView.swift */; };
+		6BCC1B7930D3A97600630D67 /* LoadingThreeBallsTriangle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6530D3A97600630D67 /* LoadingThreeBallsTriangle.swift */; };
+		6BCC1B7A30D3A97600630D67 /* FlickeringDotsIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B5F30D3A97600630D67 /* FlickeringDotsIndicatorView.swift */; };
+		6BCC1B7B30D3A97600630D67 /* LoadingThreeBallsRotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6430D3A97600630D67 /* LoadingThreeBallsRotation.swift */; };
+		6BCC1B7C30D3A97600630D67 /* RotatingDotsIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6730D3A97600630D67 /* RotatingDotsIndicatorView.swift */; };
+		6BCC1B7D30D3A97600630D67 /* LoadingDoubleHelix.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B6230D3A97600630D67 /* LoadingDoubleHelix.swift */; };
+		6BCC1B7F30D3AB8100630D67 /* TikTokRefreshIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B7E30D3AB8100630D67 /* TikTokRefreshIndicatorView.swift */; };
+		6BCC1B8130D3AE1300630D67 /* ThreeTriangleSwapingDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8030D3AE1300630D67 /* ThreeTriangleSwapingDots.swift */; };
+		6BCC1B8330D3AE7300630D67 /* TwoSquaresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8230D3AE7300630D67 /* TwoSquaresView.swift */; };
+		6BCC1B8530D3B53100630D67 /* FourSquaresGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8430D3B53100630D67 /* FourSquaresGridView.swift */; };
+		6BCC1B8730D3BE3000630D67 /* SquareOrbitScatterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8630D3BE3000630D67 /* SquareOrbitScatterView.swift */; };
+		6BCC1B8930D3BE5600630D67 /* SquareMatrixScatterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8830D3BE5600630D67 /* SquareMatrixScatterView.swift */; };
+		6BCC1B8B30D3BE8000630D67 /* ThreeSquaresShiftIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8A30D3BE8000630D67 /* ThreeSquaresShiftIndicatorView.swift */; };
+		6BCC1B8D30D3C41400630D67 /* SpiralDotsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8C30D3C41400630D67 /* SpiralDotsView.swift */; };
+		6BCC1B8F30D3C43300630D67 /* ClockHandSpinnerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCC1B8E30D3C43300630D67 /* ClockHandSpinnerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6BCC1B3F30D3A92E00630D67 /* LCActivityIndicatorDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LCActivityIndicatorDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BCC1B5330D3A95500630D67 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6BCC1B5430D3A95500630D67 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6BCC1B5530D3A95500630D67 /* LCActivityIndicatorDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LCActivityIndicatorDemoApp.swift; sourceTree = "<group>"; };
+		6BCC1B5A30D3A97600630D67 /* AccordionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccordionView.swift; sourceTree = "<group>"; };
+		6BCC1B5B30D3A97600630D67 /* ArcsIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcsIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B5C30D3A97600630D67 /* AudioWaveEqualizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioWaveEqualizer.swift; sourceTree = "<group>"; };
+		6BCC1B5D30D3A97600630D67 /* DefaultIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B5E30D3A97600630D67 /* EqualizerIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EqualizerIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B5F30D3A97600630D67 /* FlickeringDotsIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlickeringDotsIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B6030D3A97600630D67 /* GradientIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B6130D3A97600630D67 /* GrowingArcIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowingArcIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B6230D3A97600630D67 /* LoadingDoubleHelix.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingDoubleHelix.swift; sourceTree = "<group>"; };
+		6BCC1B6330D3A97600630D67 /* LoadingThreeBallsBouncing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingThreeBallsBouncing.swift; sourceTree = "<group>"; };
+		6BCC1B6430D3A97600630D67 /* LoadingThreeBallsRotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingThreeBallsRotation.swift; sourceTree = "<group>"; };
+		6BCC1B6530D3A97600630D67 /* LoadingThreeBallsTriangle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingThreeBallsTriangle.swift; sourceTree = "<group>"; };
+		6BCC1B6630D3A97600630D67 /* PulseCircleIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseCircleIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B6730D3A97600630D67 /* RotatingDotsIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotatingDotsIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B6830D3A97600630D67 /* ScalingDotsIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScalingDotsIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B6A30D3A97600630D67 /* LCActivityIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LCActivityIndicator.swift; sourceTree = "<group>"; };
+		6BCC1B6B30D3A97600630D67 /* LCIndicatorType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LCIndicatorType.swift; sourceTree = "<group>"; };
+		6BCC1B7E30D3AB8100630D67 /* TikTokRefreshIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikTokRefreshIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B8030D3AE1300630D67 /* ThreeTriangleSwapingDots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreeTriangleSwapingDots.swift; sourceTree = "<group>"; };
+		6BCC1B8230D3AE7300630D67 /* TwoSquaresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwoSquaresView.swift; sourceTree = "<group>"; };
+		6BCC1B8430D3B53100630D67 /* FourSquaresGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FourSquaresGridView.swift; sourceTree = "<group>"; };
+		6BCC1B8630D3BE3000630D67 /* SquareOrbitScatterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquareOrbitScatterView.swift; sourceTree = "<group>"; };
+		6BCC1B8830D3BE5600630D67 /* SquareMatrixScatterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquareMatrixScatterView.swift; sourceTree = "<group>"; };
+		6BCC1B8A30D3BE8000630D67 /* ThreeSquaresShiftIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreeSquaresShiftIndicatorView.swift; sourceTree = "<group>"; };
+		6BCC1B8C30D3C41400630D67 /* SpiralDotsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiralDotsView.swift; sourceTree = "<group>"; };
+		6BCC1B8E30D3C43300630D67 /* ClockHandSpinnerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockHandSpinnerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6BCC1B3C30D3A92E00630D67 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6BCC1B3630D3A92D00630D67 = {
+			isa = PBXGroup;
+			children = (
+				6BCC1B5630D3A95500630D67 /* LCActivityIndicatorDemo */,
+				6BCC1B4030D3A92E00630D67 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6BCC1B4030D3A92E00630D67 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6BCC1B3F30D3A92E00630D67 /* LCActivityIndicatorDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6BCC1B5630D3A95500630D67 /* LCActivityIndicatorDemo */ = {
+			isa = PBXGroup;
+			children = (
+				6BCC1B5330D3A95500630D67 /* Assets.xcassets */,
+				6BCC1B5430D3A95500630D67 /* ContentView.swift */,
+				6BCC1B5530D3A95500630D67 /* LCActivityIndicatorDemoApp.swift */,
+				6BCC1B6C30D3A97600630D67 /* Sources */,
+			);
+			path = LCActivityIndicatorDemo;
+			sourceTree = "<group>";
+		};
+		6BCC1B6930D3A97600630D67 /* ActivityIndicators */ = {
+			isa = PBXGroup;
+			children = (
+				6BCC1B5A30D3A97600630D67 /* AccordionView.swift */,
+				6BCC1B5B30D3A97600630D67 /* ArcsIndicatorView.swift */,
+				6BCC1B5C30D3A97600630D67 /* AudioWaveEqualizer.swift */,
+				6BCC1B5D30D3A97600630D67 /* DefaultIndicatorView.swift */,
+				6BCC1B5E30D3A97600630D67 /* EqualizerIndicatorView.swift */,
+				6BCC1B5F30D3A97600630D67 /* FlickeringDotsIndicatorView.swift */,
+				6BCC1B6030D3A97600630D67 /* GradientIndicatorView.swift */,
+				6BCC1B6130D3A97600630D67 /* GrowingArcIndicatorView.swift */,
+				6BCC1B6230D3A97600630D67 /* LoadingDoubleHelix.swift */,
+				6BCC1B6330D3A97600630D67 /* LoadingThreeBallsBouncing.swift */,
+				6BCC1B6430D3A97600630D67 /* LoadingThreeBallsRotation.swift */,
+				6BCC1B6530D3A97600630D67 /* LoadingThreeBallsTriangle.swift */,
+				6BCC1B6630D3A97600630D67 /* PulseCircleIndicatorView.swift */,
+				6BCC1B6730D3A97600630D67 /* RotatingDotsIndicatorView.swift */,
+				6BCC1B6830D3A97600630D67 /* ScalingDotsIndicatorView.swift */,
+				6BCC1B8030D3AE1300630D67 /* ThreeTriangleSwapingDots.swift */,
+				6BCC1B8A30D3BE8000630D67 /* ThreeSquaresShiftIndicatorView.swift */,
+				6BCC1B8230D3AE7300630D67 /* TwoSquaresView.swift */,
+				6BCC1B8430D3B53100630D67 /* FourSquaresGridView.swift */,
+				6BCC1B8630D3BE3000630D67 /* SquareOrbitScatterView.swift */,
+				6BCC1B8830D3BE5600630D67 /* SquareMatrixScatterView.swift */,
+				6BCC1B8C30D3C41400630D67 /* SpiralDotsView.swift */,
+				6BCC1B8E30D3C43300630D67 /* ClockHandSpinnerView.swift */,
+				6BCC1B7E30D3AB8100630D67 /* TikTokRefreshIndicatorView.swift */,
+			);
+			path = ActivityIndicators;
+			sourceTree = "<group>";
+		};
+		6BCC1B6C30D3A97600630D67 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6BCC1B6930D3A97600630D67 /* ActivityIndicators */,
+				6BCC1B6A30D3A97600630D67 /* LCActivityIndicator.swift */,
+				6BCC1B6B30D3A97600630D67 /* LCIndicatorType.swift */,
+			);
+			name = Sources;
+			path = /Users/liuchuan/Documents/GitHub/LCActivityIndicator/Sources;
+			sourceTree = "<absolute>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6BCC1B3E30D3A92E00630D67 /* LCActivityIndicatorDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6BCC1B4A30D3A92E00630D67 /* Build configuration list for PBXNativeTarget "LCActivityIndicatorDemo" */;
+			buildPhases = (
+				6BCC1B3B30D3A92E00630D67 /* Sources */,
+				6BCC1B3C30D3A92E00630D67 /* Frameworks */,
+				6BCC1B3D30D3A92E00630D67 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LCActivityIndicatorDemo;
+			packageProductDependencies = (
+			);
+			productName = LCActivityIndicatorDemo;
+			productReference = 6BCC1B3F30D3A92E00630D67 /* LCActivityIndicatorDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6BCC1B3730D3A92D00630D67 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					6BCC1B3E30D3A92E00630D67 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = 6BCC1B3A30D3A92D00630D67 /* Build configuration list for PBXProject "LCActivityIndicatorDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6BCC1B3630D3A92D00630D67;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6BCC1B4030D3A92E00630D67 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6BCC1B3E30D3A92E00630D67 /* LCActivityIndicatorDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6BCC1B3D30D3A92E00630D67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BCC1B5930D3A95500630D67 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6BCC1B3B30D3A92E00630D67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BCC1B5730D3A95500630D67 /* ContentView.swift in Sources */,
+				6BCC1B7F30D3AB8100630D67 /* TikTokRefreshIndicatorView.swift in Sources */,
+				6BCC1B6D30D3A97600630D67 /* ArcsIndicatorView.swift in Sources */,
+				6BCC1B6E30D3A97600630D67 /* LCIndicatorType.swift in Sources */,
+				6BCC1B6F30D3A97600630D67 /* GradientIndicatorView.swift in Sources */,
+				6BCC1B7030D3A97600630D67 /* EqualizerIndicatorView.swift in Sources */,
+				6BCC1B7130D3A97600630D67 /* AccordionView.swift in Sources */,
+				6BCC1B7230D3A97600630D67 /* PulseCircleIndicatorView.swift in Sources */,
+				6BCC1B7330D3A97600630D67 /* GrowingArcIndicatorView.swift in Sources */,
+				6BCC1B7430D3A97600630D67 /* LCActivityIndicator.swift in Sources */,
+				6BCC1B8730D3BE3000630D67 /* SquareOrbitScatterView.swift in Sources */,
+				6BCC1B7530D3A97600630D67 /* LoadingThreeBallsBouncing.swift in Sources */,
+				6BCC1B7630D3A97600630D67 /* AudioWaveEqualizer.swift in Sources */,
+				6BCC1B7730D3A97600630D67 /* ScalingDotsIndicatorView.swift in Sources */,
+				6BCC1B8930D3BE5600630D67 /* SquareMatrixScatterView.swift in Sources */,
+				6BCC1B8F30D3C43300630D67 /* ClockHandSpinnerView.swift in Sources */,
+				6BCC1B8530D3B53100630D67 /* FourSquaresGridView.swift in Sources */,
+				6BCC1B7830D3A97600630D67 /* DefaultIndicatorView.swift in Sources */,
+				6BCC1B7930D3A97600630D67 /* LoadingThreeBallsTriangle.swift in Sources */,
+				6BCC1B8D30D3C41400630D67 /* SpiralDotsView.swift in Sources */,
+				6BCC1B8130D3AE1300630D67 /* ThreeTriangleSwapingDots.swift in Sources */,
+				6BCC1B7A30D3A97600630D67 /* FlickeringDotsIndicatorView.swift in Sources */,
+				6BCC1B7B30D3A97600630D67 /* LoadingThreeBallsRotation.swift in Sources */,
+				6BCC1B8330D3AE7300630D67 /* TwoSquaresView.swift in Sources */,
+				6BCC1B7C30D3A97600630D67 /* RotatingDotsIndicatorView.swift in Sources */,
+				6BCC1B7D30D3A97600630D67 /* LoadingDoubleHelix.swift in Sources */,
+				6BCC1B8B30D3BE8000630D67 /* ThreeSquaresShiftIndicatorView.swift in Sources */,
+				6BCC1B5830D3A95500630D67 /* LCActivityIndicatorDemoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6BCC1B4830D3A92E00630D67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QTU7D3WQQ9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6BCC1B4930D3A92E00630D67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QTU7D3WQQ9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		6BCC1B4B30D3A92E00630D67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QTU7D3WQQ9;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devliusir.LCActivityIndicatorDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		6BCC1B4C30D3A92E00630D67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QTU7D3WQQ9;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devliusir.LCActivityIndicatorDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6BCC1B3A30D3A92D00630D67 /* Build configuration list for PBXProject "LCActivityIndicatorDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BCC1B4830D3A92E00630D67 /* Debug */,
+				6BCC1B4930D3A92E00630D67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6BCC1B4A30D3A92E00630D67 /* Build configuration list for PBXNativeTarget "LCActivityIndicatorDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BCC1B4B30D3A92E00630D67 /* Debug */,
+				6BCC1B4C30D3A92E00630D67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6BCC1B3730D3A92D00630D67 /* Project object */;
+}
